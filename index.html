@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ruleta de Nombres</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo.png" type="image/x-icon" />
+</head>
+<body>
+  <div class="container">
+    <h1>Ruleta de Nombres</h1>
+    <textarea id="nameInput" placeholder="Ingresa nombres separados por coma..."></textarea>
+       <div class="controls">
+      <label><input type="checkbox" id="allowRepeats" checked /> Permitir repeticiones</label><br><br>
+      <button onclick="startGame()">Actualizar Lista</button>
+    <div class="wheel-container">
+  <div class="wheel-wrapper">
+    <div class="arrow"></div>
+    <canvas id="wheel"></canvas>
+  </div><br><br>
+  <button id="spinButton" onclick="spinWheel()">Girar</button>
+</div>
+    </div>
+    <div id="winnerDisplay"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
